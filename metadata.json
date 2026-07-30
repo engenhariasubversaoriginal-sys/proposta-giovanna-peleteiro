@@ -1,0 +1,6 @@
+{
+  "name": "Proposta Comercial — Giovanna Peleteiro Advocacia",
+  "description": "Apresentação interativa de proposta comercial de Presença Digital Inteligente e Agente de IA para Giovanna Peleteiro Advocacia, com comparativo Antes e Depois e demonstração de WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
